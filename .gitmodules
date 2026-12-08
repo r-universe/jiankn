@@ -8,6 +8,9 @@
 [submodule "pinteresturl"]
 	path = pinteresturl
 	url = https://github.com/jiankn/pinterest-url-normalizer-r
+[submodule "rmscore"]
+	path = rmscore
+	url = https://github.com/jiankn/1rmscore-r
 [submodule "textpatterns"]
 	path = textpatterns
 	url = https://github.com/jiankn/relationship-text-patterns-r
