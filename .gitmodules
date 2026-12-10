@@ -11,6 +11,9 @@
 [submodule "rmscore"]
 	path = rmscore
 	url = https://github.com/jiankn/1rmscore-r
+[submodule "scapeprofitge"]
+	path = scapeprofitge
+	url = https://github.com/jiankn/scapeprofit-ge-scenarios-r
 [submodule "textpatterns"]
 	path = textpatterns
 	url = https://github.com/jiankn/relationship-text-patterns-r
